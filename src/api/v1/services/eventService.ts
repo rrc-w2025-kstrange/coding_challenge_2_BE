@@ -89,7 +89,7 @@ export const updateEvent = async (
     return structuredClone(events[index]);
 };
 
-export const deleteItem = (id: number): string => {
+export const deleteEvent = (id: number): string => {
     const event = events.find(event => event.id === id);
 
     if (!event) {

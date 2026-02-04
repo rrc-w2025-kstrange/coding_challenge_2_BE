@@ -22,4 +22,3 @@ app.delete("/api/v1/items/:id", (req, res) => {
 
 
 
-export default app;
